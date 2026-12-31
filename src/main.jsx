@@ -205,7 +205,7 @@ function App() {
             <div className="about-profile">
               <div className="profile-photo-wrap">
                 <img
-                  src="/profile.png"
+                  src={`${import.meta.env.BASE_URL}profile.png`}
                   alt="Gaurav Kumar"
                   className="profile-photo"
                   onError={(event) => {
