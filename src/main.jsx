@@ -79,7 +79,7 @@ const experience = [
     period: "MAY 2026 — JULY 2026",
     role: "Full Stack Development Intern",
     company: "CipherByte Technologies",
-    logo: "/logos/cipherbyte.png",
+    logo: `${import.meta.env.BASE_URL}logos/cipherbyte.png`,
     description:
       "Worked on web development concepts and gained practical exposure to building and improving web-based applications.",
   },
@@ -95,7 +95,7 @@ const experience = [
     period: "APRIL 2026",
     role: "Creative Lead",
     company: "Techstrom 2.26 — College TechFest",
-    logo: "/logos/techstrom.png",
+    logo: `${import.meta.env.BASE_URL}logos/techstrom.png`,
     description:
       "Managed creative promotions, social media content, event posters and coordination for the college technical festival.",
   },
