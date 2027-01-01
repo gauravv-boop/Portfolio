@@ -208,12 +208,8 @@ function App() {
                   src={`${import.meta.env.BASE_URL}profile.png`}
                   alt="Gaurav Kumar"
                   className="profile-photo"
-                  onError={(event) => {
-                    event.currentTarget.style.display = "none";
-                    event.currentTarget.parentElement.classList.add(
-                      "photo-missing"
-                    );
-                  }}
+                  
+                   
                 />
               </div>
 
