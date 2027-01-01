@@ -87,7 +87,7 @@ const experience = [
     period: "JAN 2026 - FEB 2026",
     role: "Web Development Intern",
     company: "InAmigos Foundation",
-    logo: "/logos/inamigos.png",
+    logo: `${import.meta.env.BASE_URL}logos/inamigos.png`,
     description:
       "Gained practical experience in web development and worked with frontend technologies.",
   },
